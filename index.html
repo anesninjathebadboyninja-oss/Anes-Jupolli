@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10231f" />
+    <meta name="description" content="Anes Travel designs thoughtful journeys for people who want to experience a place, not just pass through it." />
+    <title>Anes Travel — Leave room for wonder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Anes Travel home"><span class="brand-monogram">AT</span><span class="brand-divider"></span><span class="brand-caption">TRAVEL</span></a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#destinations">Destinations</a>
+        <a href="#approach">Our approach</a>
+        <a href="#journeys">Journeys</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <a class="header-cta" href="#plan">Plan your trip <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span></button>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" role="img" aria-label="A wooden boat drifting across a clear alpine lake"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow light"><span class="eyebrow-line"></span> A travel studio for the curious</p>
+          <h1 id="hero-title">Leave room<br />for <em>wonder.</em></h1>
+          <p class="hero-copy">Thoughtful journeys, shaped around the way you want to feel when you get there.</p>
+          <a class="button button-light" href="#destinations">Find your somewhere <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-coordinate"><span>46° 41′ N</span><i></i><span>12° 05′ E</span></div>
+        <div class="hero-bottom"><span>GO BEYOND THE GUIDEBOOK</span><span>ANES TRAVEL · EST. FOR THE NEXT CHAPTER</span></div>
+      </section>
+
+      <section class="planning" id="plan" aria-label="Start planning your trip">
+        <form class="planning-form" id="trip-finder">
+          <label class="plan-field"><span class="field-icon pin-icon" aria-hidden="true">⌖</span><span class="field-copy"><span class="field-label">I’m dreaming of</span><select id="destination-select" aria-label="Choose a destination"><option value="all">Somewhere new</option><option value="italy">Italy</option><option value="japan">Japan</option><option value="greece">Greek Islands</option><option value="iceland">Iceland</option><option value="morocco">Morocco</option><option value="kenya">Kenya</option></select></span></label>
+          <span class="plan-divider" aria-hidden="true"></span>
+          <label class="plan-field"><span class="field-icon calendar-icon" aria-hidden="true">◷</span><span class="field-copy"><span class="field-label">When feels right</span><select id="month-select" aria-label="Choose a travel season"><option value="any">I’m flexible</option><option value="spring">Spring</option><option value="summer">Summer</option><option value="autumn">Autumn</option><option value="winter">Winter</option></select></span></label>
+          <span class="plan-divider" aria-hidden="true"></span>
+          <label class="plan-field travelers-field"><span class="field-icon people-icon" aria-hidden="true">♧</span><span class="field-copy"><span class="field-label">Who’s coming</span><select id="travelers-select" aria-label="Choose number of travelers"><option value="2">Two travelers</option><option value="1">Just me</option><option value="3">Three travelers</option><option value="4">Four travelers</option><option value="5">Five or more</option></select></span></label>
+          <button class="plan-submit" type="submit" aria-label="Find journeys"><span>Find a journey</span><span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="intro section-wrap" aria-labelledby="intro-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Travel with intention</p>
+        <h2 id="intro-title">The best journeys<br />feel like <em>they’re yours.</em></h2>
+        <p class="intro-copy">A tucked-away table. The long way to the water. A local who remembers your name. We bring the details together so you can be right where you are.</p>
+        <a class="text-link" href="#approach">A little about us <span aria-hidden="true">↗</span></a>
+        <span class="intro-ornament" aria-hidden="true">ANES<br /><i>✳</i><br />GO WELL</span>
+      </section>
+
+      <section class="destinations section-wrap" id="destinations" aria-labelledby="destinations-title">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Places that stay with you</p><h2 id="destinations-title">Somewhere is<br /><em>calling.</em></h2></div>
+          <p class="section-aside">A few of our favorite starting points. Each one is only the beginning.</p>
+        </div>
+        <div class="destination-grid">
+          <a class="destination-card destination-tall" href="#journeys" data-destination-link="italy">
+            <img src="./assets/images/amalfi.jpg" alt="Colorful Amalfi Coast village above the Mediterranean" loading="lazy" />
+            <span class="destination-index">01 / ITALY</span><span class="destination-name">The coast,<br /><em>at your pace.</em></span><span class="destination-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="destination-card destination-kyoto" href="#journeys" data-destination-link="japan">
+            <img src="./assets/images/kyoto.jpg" alt="Traditional Kyoto lane at golden hour" loading="lazy" />
+            <span class="destination-index">02 / JAPAN</span><span class="destination-name">A softer side<br />of <em>somewhere.</em></span><span class="destination-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="destination-card destination-island" href="#journeys" data-destination-link="greece">
+            <img src="./assets/images/island.jpg" alt="Quiet beach and clear turquoise water" loading="lazy" />
+            <span class="destination-index">03 / GREEK ISLANDS</span><span class="destination-name">Take the<br /><em>slow blue.</em></span><span class="destination-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="destination-card destination-desert" href="#journeys" data-destination-link="morocco">
+            <img src="./assets/images/desert.jpg" alt="Wide desert landscape in warm afternoon light" loading="lazy" />
+            <span class="destination-index">04 / MOROCCO</span><span class="destination-name">A different<br /><em>kind of quiet.</em></span><span class="destination-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="destination-caption"><span>01 — 04</span><span>THE WORLD, WITH A LITTLE MORE ROOM</span></p>
+      </section>
+
+      <section class="travel-styles" aria-labelledby="styles-title">
+        <div class="styles-heading"><p class="eyebrow light"><span class="eyebrow-line"></span> There’s no one way to go</p><h2 id="styles-title">What does your<br /><em>elsewhere</em> look like?</h2><p>Start with a feeling. We’ll help you find the place.</p></div>
+        <div class="style-list" role="group" aria-label="Choose a travel style">
+          <button class="style-option" type="button" data-style="coast" aria-pressed="false"><span class="style-num">01</span><span class="style-title">Salt air &amp; open water</span><span class="style-subtitle">Coast &amp; island</span><span class="style-arrow" aria-hidden="true">↗</span></button>
+          <button class="style-option" type="button" data-style="culture" aria-pressed="false"><span class="style-num">02</span><span class="style-title">Stories in every street</span><span class="style-subtitle">Culture &amp; craft</span><span class="style-arrow" aria-hidden="true">↗</span></button>
+          <button class="style-option" type="button" data-style="nature" aria-pressed="false"><span class="style-num">03</span><span class="style-title">A little closer to wild</span><span class="style-subtitle">Nature &amp; wide skies</span><span class="style-arrow" aria-hidden="true">↗</span></button>
+          <button class="style-option" type="button" data-style="slow" aria-pressed="false"><span class="style-num">04</span><span class="style-title">Nowhere in particular</span><span class="style-subtitle">Slow travel</span><span class="style-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="styles-image" role="img" aria-label="A quiet coastal town beside bright blue sea"></div>
+      </section>
+
+      <section class="approach section-wrap" id="approach" aria-labelledby="approach-title">
+        <div class="approach-visual">
+          <div class="approach-photo photo-main"><img src="./assets/images/venice.jpg" alt="A canal and old stone architecture in Venice" loading="lazy" /></div>
+          <div class="approach-photo photo-small"><img src="./assets/images/lake.jpg" alt="Mountain lake seen from a small wooden boat" loading="lazy" /></div>
+          <span class="approach-stamp" aria-hidden="true">GO<br /><em>well</em><small>COME BACK DIFFERENT</small></span>
+        </div>
+        <div class="approach-copy"><p class="eyebrow"><span class="eyebrow-line"></span> The Anes way</p><h2 id="approach-title">Thoughtfully<br /><em>put together.</em></h2><p>We believe the moments between the big sights are what make a trip yours. So we pair the things you came to see with the little discoveries you couldn’t have planned.</p><p>Every Anes journey starts with a conversation, then takes shape around you: your pace, your people, and what you want to bring home.</p><a class="text-link" href="#how-it-works">How we make it yours <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="journeys section-wrap" id="journeys" aria-labelledby="journeys-title">
+        <div class="section-heading journey-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> A few ways to begin</p><h2 id="journeys-title">Journeys with<br /><em>room to wander.</em></h2></div>
+          <div class="journey-head-tools"><p id="journey-count" aria-live="polite">A few considered itineraries</p><button class="clear-filter" id="clear-filter" type="button" hidden>Clear filters <span aria-hidden="true">×</span></button></div>
+        </div>
+        <div class="journey-grid" id="journey-grid">
+          <article class="journey-card" data-destination="italy" data-style="coast slow" data-season="summer autumn" data-image="amalfi">
+            <button class="journey-image" type="button" data-trip="amalfi" aria-label="Explore Coastlines, unhurried"><img src="./assets/images/amalfi.jpg" alt="Amalfi Coast cliffs and harbor" loading="lazy" /><span class="image-index">ANES JOURNEY 001</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>ITALY</span><span>8 DAYS · COAST &amp; COUNTRYSIDE</span></div><h3>Coastlines, unhurried</h3><p>Slow mornings, hillside paths, and the small places between the famous ones.</p><button class="journey-link" type="button" data-trip="amalfi">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="journey-card" data-destination="japan" data-style="culture slow" data-season="spring autumn" data-image="kyoto">
+            <button class="journey-image" type="button" data-trip="japan" aria-label="Explore A season in Japan"><img src="./assets/images/kyoto.jpg" alt="Kyoto pagoda above a traditional street" loading="lazy" /><span class="image-index">ANES JOURNEY 002</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>JAPAN</span><span>12 DAYS · CULTURE &amp; CRAFT</span></div><h3>A season in Japan</h3><p>Quiet temple gardens, neighborhood kitchens, and a different rhythm of day.</p><button class="journey-link" type="button" data-trip="japan">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="journey-card" data-destination="greece" data-style="coast slow" data-season="summer" data-image="island">
+            <button class="journey-image" type="button" data-trip="greece" aria-label="Explore The islands, by water"><img src="./assets/images/island.jpg" alt="Sunlit island shore and calm Mediterranean water" loading="lazy" /><span class="image-index">ANES JOURNEY 003</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>GREEK ISLANDS</span><span>9 DAYS · ISLAND HOPPING</span></div><h3>The islands, by water</h3><p>Take the ferry, stay a little longer, and let the afternoon decide.</p><button class="journey-link" type="button" data-trip="greece">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="journey-card" data-destination="iceland" data-style="nature" data-season="winter autumn" data-image="alpine">
+            <button class="journey-image" type="button" data-trip="iceland" aria-label="Explore The quiet edge"><img src="./assets/images/alpine.jpg" alt="A broad mountain valley beneath a bright sky" loading="lazy" /><span class="image-index">ANES JOURNEY 004</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>ICELAND</span><span>7 DAYS · WILD PLACES</span></div><h3>The quiet edge</h3><p>Wide-open landscapes, warm places to land, and time to take the long way.</p><button class="journey-link" type="button" data-trip="iceland">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="journey-card" data-destination="morocco" data-style="culture nature" data-season="spring autumn winter" data-image="desert">
+            <button class="journey-image" type="button" data-trip="morocco" aria-label="Explore Between medina and desert"><img src="./assets/images/desert.jpg" alt="Warm desert cliffs and wide open landscape" loading="lazy" /><span class="image-index">ANES JOURNEY 005</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>MOROCCO</span><span>10 DAYS · CITY &amp; DESERT</span></div><h3>Between medina &amp; desert</h3><p>Colorful corners, generous tables, and a night beneath the open sky.</p><button class="journey-link" type="button" data-trip="morocco">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="journey-card" data-destination="kenya" data-style="nature slow" data-season="summer winter" data-image="safari">
+            <button class="journey-image" type="button" data-trip="kenya" aria-label="Explore Under open skies"><img src="./assets/images/safari.jpg" alt="African savanna and acacia trees at sunset" loading="lazy" /><span class="image-index">ANES JOURNEY 006</span><span class="image-arrow" aria-hidden="true">↗</span></button>
+            <div class="journey-meta"><span>KENYA</span><span>9 DAYS · SAFARI &amp; SAVANNA</span></div><h3>Under open skies</h3><p>Early light, unhurried game drives, and evenings around the fire.</p><button class="journey-link" type="button" data-trip="kenya">Discover this journey <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <p class="journey-empty" id="journey-empty" hidden>No journeys match those choices yet. Clear filters or ask us to plan something just for you.</p>
+        <div class="journey-bottom"><span>Each journey is a starting point.</span><a href="#plan">Let’s shape yours <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="how section-wrap" id="how-it-works" aria-labelledby="how-title">
+        <div class="how-intro"><p class="eyebrow"><span class="eyebrow-line"></span> Simple by design</p><h2 id="how-title">From first thought<br />to <em>just there.</em></h2><p>Good travel planning should feel like part of the anticipation.</p></div>
+        <div class="how-steps">
+          <article class="how-step"><span class="step-number">01</span><div><h3>Tell us what moves you</h3><p>A place, a feeling, a favorite way to spend a day. We’ll start wherever you are.</p></div><span class="step-mark" aria-hidden="true">✳</span></article>
+          <article class="how-step"><span class="step-number">02</span><div><h3>We find the shape of it</h3><p>Your travel designer brings together stays, local moments, and the room to improvise.</p></div><span class="step-mark" aria-hidden="true">✳</span></article>
+          <article class="how-step"><span class="step-number">03</span><div><h3>You go, we’re right here</h3><p>Leave the logistics with us. Keep the good surprises for yourself.</p></div><span class="step-mark" aria-hidden="true">✳</span></article>
+        </div>
+      </section>
+
+      <section class="field-notes" aria-labelledby="field-title">
+        <div class="field-image"><img src="./assets/images/paris.jpg" alt="Paris rooftops in warm late-afternoon light" loading="lazy" /></div>
+        <div class="field-copy"><p class="eyebrow light"><span class="eyebrow-line"></span> A note from the road</p><p class="field-quote" id="field-title">“Somewhere along the way, the itinerary becomes <em>your story.</em>”</p><span class="field-rule"></span><p class="field-caption">A GOOD JOURNEY LEAVES SPACE FOR THE UNPLANNED.</p><a class="button button-outline-light" href="#journal">Read our field notes <span aria-hidden="true">↗</span></a></div>
+      </section>
+
+      <section class="journal section-wrap" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading journal-heading"><div><p class="eyebrow"><span class="eyebrow-line"></span> Notes for the road</p><h2 id="journal-title">A little inspiration<br /><em>for later.</em></h2></div><a class="text-link" href="#newsletter">Get the occasional letter <span aria-hidden="true">↗</span></a></div>
+        <div class="journal-grid">
+          <article class="journal-card"><a class="journal-image" href="#journeys" aria-label="Explore a slower way through Kyoto"><img src="./assets/images/kyoto.jpg" alt="Traditional Kyoto streets at dusk" loading="lazy" /></a><p class="journal-category">A DIFFERENT PACE · JAPAN</p><h3><a href="#journeys">A slower way through Kyoto</a></h3><p>Leave a little room between the places you came to see.</p></article>
+          <article class="journal-card"><a class="journal-image" href="#journeys" aria-label="Explore the coast beyond the postcard"><img src="./assets/images/amalfi.jpg" alt="Amalfi coastline and harbor" loading="lazy" /></a><p class="journal-category">COASTLINES · ITALY</p><h3><a href="#journeys">The coast beyond the postcard</a></h3><p>One more turn, one smaller beach, one long lunch.</p></article>
+          <article class="journal-card"><a class="journal-image" href="#journeys" aria-label="Explore a night under open skies"><img src="./assets/images/safari.jpg" alt="Acacia trees across the African savanna" loading="lazy" /></a><p class="journal-category">WIDE SKIES · KENYA</p><h3><a href="#journeys">A night under open skies</a></h3><p>When the day gets quiet, the whole landscape changes.</p></article>
+        </div>
+      </section>
+
+      <section class="faq section-wrap" aria-labelledby="faq-title">
+        <div class="faq-intro"><p class="eyebrow"><span class="eyebrow-line"></span> A few good questions</p><h2 id="faq-title">Before you<br /><em>go.</em></h2><p>And if there’s something else on your mind, we’re happy to talk it through.</p><a class="text-link" href="#plan">Start a conversation <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-list">
+          <details><summary>What does Anes Travel plan?<span aria-hidden="true"></span></summary><p>We design custom leisure journeys, from a long weekend to a multi-stop adventure. The itinerary, pace, and details are shaped around your interests.</p></details>
+          <details><summary>Can I change one of the sample journeys?<span aria-hidden="true"></span></summary><p>Absolutely. The journeys on this page are starting points. We can adjust the length, pace, places, and experiences to fit what you have in mind.</p></details>
+          <details><summary>When should I start planning?<span aria-hidden="true"></span></summary><p>Whenever the idea starts to take shape. Some places and seasons benefit from more notice; your travel designer can help you work back from your preferred dates.</p></details>
+          <details><summary>Do you plan for families and groups?<span aria-hidden="true"></span></summary><p>Yes. We can design around families, friends, solo travelers, and small groups, with the right rhythm and practical details for everyone.</p></details>
+        </div>
+      </section>
+
+      <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+        <div class="newsletter-mark" aria-hidden="true">ANES <span>✳</span> TRAVEL</div>
+        <p class="eyebrow light"><span class="eyebrow-line"></span> A letter, now and then</p>
+        <h2 id="newsletter-title">A little world<br />in your <em>inbox.</em></h2>
+        <p>Notes from the road, small discoveries, and ideas for wherever next.</p>
+        <form class="newsletter-form" id="newsletter-form"><label class="visually-hidden" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required /><button type="submit" aria-label="Subscribe to the Anes Travel letter">Count me in <span aria-hidden="true">↗</span></button></form>
+        <span class="newsletter-note">A DEMO FORM — NO EMAIL WILL BE SENT OR STORED.</span>
+        <p class="newsletter-success" id="newsletter-success" role="status" hidden>Thanks for your interest. This demo form does not subscribe or store email addresses.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main"><a class="brand footer-brand" href="#top" aria-label="Anes Travel home"><span class="brand-monogram">AT</span><span class="brand-divider"></span><span class="brand-caption">TRAVEL</span></a><p>Go well. Come back different.</p><a class="footer-plan" href="#plan">Let’s plan your next <span aria-hidden="true">↗</span></a></div>
+      <div class="footer-bottom"><span>© 2026 ANES TRAVEL</span><span>Thoughtful journeys, made around you.</span><a href="./assets/images/credits.md">Image credits</a><a href="#top">Back to top ↑</a></div>
+    </footer>
+
+    <dialog class="trip-dialog" id="trip-dialog" aria-labelledby="trip-dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close journey details">×</button>
+      <div class="dialog-photo"><img id="dialog-image" src="" alt="" /></div>
+      <div class="dialog-copy"><p class="eyebrow" id="dialog-kicker"></p><h2 id="trip-dialog-title"></h2><p id="dialog-description"></p><div class="dialog-details"><span id="dialog-duration"></span><span id="dialog-style"></span></div><form id="trip-enquiry"><label for="enquiry-email">Where can we reach you?</label><div class="enquiry-row"><input id="enquiry-email" type="email" placeholder="Your email address" required /><button class="button button-dark" type="submit">Let’s talk <span aria-hidden="true">↗</span></button></div><small>This is a demo form. It does not send or save your information.</small><p class="enquiry-success" id="enquiry-success" role="status" hidden>Thanks — this demo doesn’t send your request, but a travel designer would be in touch here.</p></form></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
